@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Registration Form</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body >
+
+  <h1 style="text-align:center; color: rgb(243, 249, 252); background-color: rgb(120, 46, 122);">REGISTRATION FORM</h1>
+
+  <form method="post" action="#">
+
+    <fieldset>
+      <legend><h2 style="background-color:rgb(241, 191, 243);">PERSONAL DETAILS:</h2></legend>
+      <table>
+        <tr>
+          <td>FIRST NAME:</td>
+          <td><input type="text" name="firstName" placeholder="Enter your first name" required></td>
+          <td>LAST NAME:</td>
+          <td><input type="text" name="lastName"placeholder="Enter your last name" required></td>
+        </tr>
+        <tr>
+          <td>EMAIL:</td>
+          <td><input type="email" name="email" placeholder="Enter your email Id" required></td>
+        </tr>
+        <tr>
+          <td>PHONE NUMBER:</td>
+          <td><input type="tel" name="phoneNumber"placeholder="Enter your mobile number" maxlength="10" pattern="\d{10}" ></td>
+        </tr>
+      </table>
+    </fieldset>
+    <br><hr>
+
+    <fieldset>
+      <legend><h2 style="background-color:rgb(241, 191, 243);">ACCOUNT DETAILS:</h2></legend>
+      <table>
+        <tr>
+          <td>USERNAME:</td>
+          <td><input type="text" name="username" placeholder="Enter username" minlength="5" maxlength="15" required></td>
+        </tr>
+        <tr>
+          <td>PASSWORD:</td>
+          <td><input type="password" name="password" 
+                pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z])(?=.*[^a-zA-Z0-9]).{8,}" 
+                 title="Password must contain at least one number, one uppercase and lowercase letter, one special character, and be at least 8 characters long." 
+                 placeholder="Enter new password" required></td>
+        </tr>
+        <tr>
+          <td>CONFIRM PASSWORD:</td>
+          <td><input type="password" name="confirmPassword" placeholder="Re-Enter new password"  required></td>
+        </tr>
+      </table>
+    </fieldset>
+    <br><hr>
+
+    <fieldset>
+      <legend><h2 style="background-color:rgb(241, 191, 243);">ADDRESS:</h2></legend>
+      <table>
+        <tr>
+          <td>ADDRESS LINE 1:</td>
+          <td><textarea name="address1" placeholder ="Enter your address1"  required ></textarea></td>
+        </tr>
+        <tr>
+          <td>ADDRESS LINE 2:</td>
+          <td><textarea name="address2"placeholder="Enter your address2"  required></textarea></td>
+        </tr>
+        <tr>
+          <td>CITY:</td>
+          <td><input type="text" name="city"placeholder="Enter your city"   required></td>
+        </tr>
+        <tr>
+          <td>STATE:</td>
+          <td><input type="text" name="state"placeholder="Enter your State" required></td>
+        </tr>
+        <tr>
+          <td>ZIP CODE:</td>
+          <td><input type="number" name="zip" placeholder="Enter your zipcode" required></td>
+        </tr>
+      </table>
+    </fieldset>
+    <br><hr>
+
+    <fieldset >
+      <legend><h2 style="background-color:rgb(241, 191, 243);">PREFERENCES:</h2></legend>
+      <table>
+        <tr>
+          <td>GENDER:</td>
+          <td>
+            <input type="radio" name="gender" value="male" required> Male
+            <input type="radio" name="gender" value="female"> Female
+            <input type="radio" name="gender" value="other"> Other
+          </td>
+        </tr>
+        <tr>
+          <td>SUBSCRIBE TO NEWSLETTER:</td>
+          <td><input type="checkbox" name="newsletter"></td>
+        </tr>
+        <tr>
+          <td>SHORT BIO:</td>
+          <td><textarea name="bio" maxlength="200"></textarea></td>
+        </tr>
+      </table>
+    </fieldset>
+    <br><hr>
+
+    <fieldset>
+      <legend><h2 style="background-color:rgb(241, 191, 243);">TERMS AND CONDITIONS</h2></legend>
+      <label>
+        <input type="checkbox" name="terms" required> I accept the terms and conditions
+      </label>
+      <br><br>
+      <iframe style="width:100%; height:170px;" srcdoc="Acceptance of Terms,
+      By accessing or using our services, you agree to be bound by these Terms and Conditions. If you do not agree with any part of these terms, you may not access or use our services.
+      Our services include [brief description of services provided]. We reserve the right to modify, suspend, or discontinue any aspect of our services at any time, with or without notice."></iframe>
+    </fieldset>
+    <br><hr>
+
+    <div style="text-align: center;">
+      <input type="submit" value="REGISTRER" style="padding: 10px 20px;color: ; font-size: 16px;">
+    </div>
+
+  </form>
+</body>
+</html>
